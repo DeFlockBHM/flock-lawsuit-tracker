@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "notes": "data/lawsuits.json is kept current by the weekly automated run (scripts/update_tracker.py), which only searches a ~7-10 day window each time. Because the repo launched empty, that narrow window meant the first scheduled run could only find lawsuits filed in roughly the prior week (Jimison) and structurally could not backfill older cases. This 2026-08-04 batch is a manual backfill research pass covering several notable Flock-related suits, added with verified:false pending human review. Aggregate 'as of' figures from external trackers should be checked against, not summed with, this list.",
   "aggregate_trackers": [],
   "lawsuits": [
@@ -258,17 +258,16 @@
       ],
       "claim_type": "data_broker_privacy",
       "allegation_summary": "Federal suit against Flock Safety alleging its ALPR network enables unauthorized mass collection and sharing of license-plate data, framed around privacy and data-broker-style claims; part of a wave of 2026 California suits over Flock sharing plate data with out-of-state and federal agencies.",
-      "status": "ongoing",
+      "status": "ruling_for_defendant",
       "settlement_amount_usd": null,
-      "status_detail": "On Nov. 21, 2026, U.S. District Judge Vince Chhabria (N.D. Cal.) remanded the case to San Mateo County Superior Court, finding plaintiffs lacked Article III standing to pursue their first four claims (California ALPR Act) in federal court; remand was by agreement of the parties without reaching the fifth claim.",
-      "last_updated": "2026-11-24",
+      "status_detail": "On November 23, 2026, a federal judge remanded the consolidated California privacy class action back to state court, ruling that plaintiffs failed to establish the concrete injury needed for Article III standing in federal court.",
+      "last_updated": "2026-11-23",
       "sources": [
-        "https://www.mlex.com/mlex/data-privacy-security/articles/2558327",
-        "https://news.bloomberglaw.com/litigation/flock-privacy-suit-appears-headed-back-to-california-state-court"
+        "https://www.mlex.com/mlex/data-privacy-security/articles/2558884"
       ],
-      "content_hash": "sha256:d142e55628b025ffee1fb01192637fda876330255257384447f53476c7c04874",
+      "content_hash": "sha256:29986dc7c5e60c931e9b69be0c11ef6d3c59090c32479e04bb73707a54a31a7a",
       "first_seen_at": "2026-08-04T00:00:00.000000+00:00",
-      "last_seen_at": "2026-11-24T01:28:15.053924+00:00",
+      "last_seen_at": "2026-12-01T04:25:53.033475+00:00",
       "verified": false
     },
     {
@@ -844,6 +843,38 @@
       "content_hash": "sha256:1ed54b5d80cde759b8c67e2c2a367c5c56a14f5102af417252316a63fe663a88",
       "first_seen_at": "2026-11-24T01:28:15.053924+00:00",
       "last_seen_at": "2026-11-24T01:28:15.053924+00:00",
+      "verified": false
+    },
+    {
+      "id": "freeman-v-boulder-2026-co",
+      "case_name": "Freeman v. City of Boulder",
+      "court": "Boulder County District Court",
+      "state": "CO",
+      "filed_date": "2026-05-27",
+      "defendant_type": "deploying_agency",
+      "defendants": [
+        "City of Boulder",
+        "Boulder Police Department"
+      ],
+      "plaintiffs": [
+        "William Freeman",
+        "Gwen Steel"
+      ],
+      "claim_type": "fourth_amendment",
+      "allegation_summary": "Proposed class action alleging Boulder Police Department's network of roughly 40 Flock ALPR cameras constitutes a warrantless search under the Colorado Constitution, enabling officers to reconstruct residents' daily movements without a warrant; also includes a public-records claim over denial of Freeman's request for images of his own vehicle.",
+      "status": "ongoing",
+      "status_detail": "On November 18, 2026, Judge Michael Kotlarczyk denied the city's motion to dismiss, holding the Flock camera network plausibly constitutes an unlawful search and seizure under Article II, Section 7 of the Colorado Constitution; also allowed the public-records claim to proceed. Ruling does not resolve the ultimate merits.",
+      "last_updated": "2026-11-30",
+      "sources": [
+        "https://reclaimthenet.org/boulder-flock-cameras-warrantless-search-ruling",
+        "https://boulderreportinglab.org/2026/11/24/boulder-judge-rejects-police-privacy-arguments-in-flock-surveillance-lawsuit/",
+        "https://www.denver7.com/news/local-news/boulder-county-judge-lets-lawsuit-over-boulders-flock-cameras-move-forward",
+        "https://yellowscene.com/2026/11/21/in-a-first-under-the-colorado-constitution-court-holds-that-flocks-warrantless-surveillance-dragnet-is-unconstitutional/",
+        "https://www.law360.com/classaction/articles/2552388"
+      ],
+      "content_hash": "sha256:f4c5f2c9b71bac602d4448a890479812f09350ddd9c9989057f6e3d32bbb425b",
+      "first_seen_at": "2026-12-01T04:25:53.033475+00:00",
+      "last_seen_at": "2026-12-01T04:25:53.033475+00:00",
       "verified": false
     }
   ]
