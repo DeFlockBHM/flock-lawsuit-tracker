@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-08",
   "notes": "data/lawsuits.json is kept current by the weekly automated run (scripts/update_tracker.py), which only searches a ~7-10 day window each time. Because the repo launched empty, that narrow window meant the first scheduled run could only find lawsuits filed in roughly the prior week (Jimison) and structurally could not backfill older cases. This 2026-08-04 batch is a manual backfill research pass covering several notable Flock-related suits, added with verified:false pending human review. Aggregate 'as of' figures from external trackers should be checked against, not summed with, this list.",
   "aggregate_trackers": [],
   "lawsuits": [
@@ -489,15 +489,14 @@
       "claim_type": "fourth_amendment",
       "allegation_summary": "Institute for Justice-represented plaintiffs allege Norfolk's 176+ Flock ALPR cameras create a warrantless surveillance dragnet that tracked one plaintiff 526 times and another 849 times in about four months, violating the Fourth Amendment.",
       "status": "appealed",
-      "status_detail": "Fourth Circuit appeal (No. 26-1227) is fully briefed; oral argument tentatively calendared for the week of December 8-11, 2026, though a September filing by Norfolk's counsel indicated a possible scheduling conflict that week, so the date may move.",
-      "last_updated": "2026-11-16",
+      "status_detail": "Fourth Circuit oral argument, previously tentatively calendared for the week of Dec. 8, 2026, has reportedly been pushed to January due to counsel unavailability.",
+      "last_updated": "2026-12-08",
       "sources": [
-        "https://flockcamera.app/guides/can-police-search-flock-without-a-warrant",
         "https://settlementinsight.com/flock-safety-lawsuit"
       ],
-      "content_hash": "sha256:d58ba1f1b7f4475e41740a37a96e623e24da95cb34b5ae20b84166af12f21647",
+      "content_hash": "sha256:03cb33cf7f594cdd9aa731d4a2aa2bf35753d3b2350f497904e8a3ed384c5a21",
       "first_seen_at": "2026-09-28T20:22:54.011250+00:00",
-      "last_seen_at": "2026-11-16T23:11:24.765822+00:00",
+      "last_seen_at": "2026-12-08T03:20:31.698792+00:00",
       "verified": false
     },
     {
@@ -780,16 +779,14 @@
       "claim_type": "data_broker_privacy",
       "allegation_summary": "Class action alleges Home Depot installed Flock Safety ALPR cameras at entrances/exits of its 233 California store parking lots without required ALPR Privacy Act disclosures, and that the resulting vehicle/plate data was connected to Flock's nationwide network and made accessible to law enforcement, including out-of-state and federal agencies.",
       "status": "ongoing",
-      "status_detail": "Consolidated in June 2026 as In re Home Depot ALPR Litigation, No. 3:26-cv-03103. Home Depot has moved to dismiss; no class certified; a September 1, 2026 court order set a jury trial for May 22, 2029; no settlement as of Nov 8, 2026.",
-      "last_updated": "2026-11-08",
+      "status_detail": "Active docket activity Dec. 1\u20134, 2026: motions referred (Dec. 1), order on motion for leave to file (Dec. 2), and opposition/response briefing (Dec. 4). No ruling or settlement yet.",
+      "last_updated": "2026-12-08",
       "sources": [
-        "https://trypayout.app/settlements/home-depot-lawsuit",
-        "https://openclassactions.com/news/home-depot-license-plate-surveillance-class-action-complaint-filed.php",
         "https://settlementinsight.com/home-depot-class-action-lawsuit"
       ],
-      "content_hash": "sha256:e2d7387386bab4f5b4d65d6ee899f77ce54019d4b34c3cd2fc81cd661207694a",
+      "content_hash": "sha256:1907d35d3ce48edf0d6fc0db558952d527fc5fbe27a48f8836b75161e8470e57",
       "first_seen_at": "2026-11-09T23:17:00.358717+00:00",
-      "last_seen_at": "2026-11-09T23:17:00.358717+00:00",
+      "last_seen_at": "2026-12-08T03:20:31.698792+00:00",
       "verified": false
     },
     {
@@ -875,6 +872,33 @@
       "content_hash": "sha256:f4c5f2c9b71bac602d4448a890479812f09350ddd9c9989057f6e3d32bbb425b",
       "first_seen_at": "2026-12-01T04:25:53.033475+00:00",
       "last_seen_at": "2026-12-01T04:25:53.033475+00:00",
+      "verified": false
+    },
+    {
+      "id": "javorsky-v-flock-2026-ca-alameda",
+      "case_name": "Javorsky, et al. v. Flock Group Inc. (Alameda County refiling)",
+      "court": "Superior Court of California, County of Alameda",
+      "state": "CA",
+      "filed_date": "2026-11-25",
+      "defendant_type": "flock_inc",
+      "defendants": [
+        "Flock Group Inc."
+      ],
+      "plaintiffs": [
+        "Daniel Javorsky",
+        "and four other drivers (unnamed in coverage)"
+      ],
+      "claim_type": "data_broker_privacy",
+      "allegation_summary": "New state-court class action alleging Flock let federal and out-of-state law enforcement agencies search California drivers' license plate data in violation of California's ALPR Privacy Act (SB 34); seeks injunctive relief barring such sharing. Appears to follow the earlier federal Javorsky case which resulted in a ruling for Flock.",
+      "status": "filed",
+      "status_detail": "Filed Nov. 25, 2026 in Alameda County Superior Court; no ruling yet reported.",
+      "last_updated": "2026-12-08",
+      "sources": [
+        "https://www.claimdepot.com/cases/flock-safety-hit-with-class-action-over-alleged-illegal-sharing-of-california-license-plate-data"
+      ],
+      "content_hash": "sha256:e941aa635e4578f3aa27247554589c2e0778d880a0e64c999ee8721190889135",
+      "first_seen_at": "2026-12-08T03:20:31.698792+00:00",
+      "last_seen_at": "2026-12-08T03:20:31.698792+00:00",
       "verified": false
     }
   ]
